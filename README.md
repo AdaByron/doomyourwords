@@ -228,36 +228,3 @@ descargar y soltar.
 4. Play. La automatización dibujada en las pistas de la plantilla (macros,
    volumen) sigue activa y se suma a la dinámica que trae el MIDI.
 
-### Sonar como un Lyra-8
-
-El Lyra-8 (y sus clones) no es un sinte "de teclado": tiene 8 voces con su
-propio potenciómetro de afinación, FM cruzada entre voces, hyper-LFO, delay
-y distorsión. Dos caminos:
-
-Para la versión final en tu DAW, con los sintes de verdad (filas 1-8 en el
-Lyra-8/OktaDie, filas 9-16 en el Terra o un polisinte cristalino):
-
-- **OktaDie** (Diego Capoccitti, AU/VST3, ≈ 10 $): inspirado en el Lyra-8 y
-  **responde a notas MIDI con su altura**, pitch bend y aftertouch. Pon una
-  instancia en cada pista de GarageBand/Logic y las notas fijas del fichero
-  ya suenan en la altura correcta; sube el feedback del delay y el drive.
-- **Lira-8** (Mike Moreno DSP, AU/VST, gratis/donación): emulación fiel en
-  Pure Data. Las notas MIDI solo *disparan* los sensores; la altura la fija
-  cada potenciómetro de voz. Por eso `generar_midi.py` imprime la nota y su
-  frecuencia en Hz (columna "altura / Hz"): afina a mano cada voz a esa
-  frecuencia. Como son 8 voces por instancia, usa dos instancias (filas 1-8
-  y 9-16).
-
-Si usas el Lyra-8 físico, el mismo listado de Hz sirve para afinarlo de oído
-o con afinador, y el MIDI de la obra puede disparar las voces vía un
-conversor MIDI→CV/gate. El Terra físico se puede tocar por MIDI (notas) y
-recibe las filas 9-16 tal cual; CC1 y aftertouch van bien mapeados al
-parámetro de timbre/brillo del algoritmo elegido.
-
-## Ejemplo incluido
-
-`ejemplos/` contiene un diálogo de prueba, su fichero de frecuencias y las
-obras de 30 min generadas con cada configuración (`obra_arco_mod.mid` —la
-versión por defecto—, `obra_arco_mod_lyra_terra_D3.mid` y `_D4.mid` —la misma,
-etiquetada por sinte, con tónica D3 o D4—, `obra_arco.mid`, `obra_mod.mid`, `obra_drone.mid`),
-más bocetos de 3 min en mp3 en `ejemplos/previews/`.
