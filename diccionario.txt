@@ -1,0 +1,22 @@
+# Una palabra (o expresión) por línea. Las líneas que empiezan por # se ignoran.
+# Sustituye esta lista por las palabras que quieras escuchar en el diálogo.
+tiempo
+nada
+siempre
+nunca
+miedo
+luz
+sombra
+silencio
+cuerpo
+memoria
+noche
+agua
+tierra
+fuego
+voz
+muerte
+vida
+no sé
+quizás
+verdad

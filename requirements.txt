@@ -1,0 +1,10 @@
+mido>=1.3
+numpy>=1.24
+scipy>=1.10
+faster-whisper>=1.0
+--only-binary av   # nunca compilar PyAV: pip elige la versión con binario para tu Mac
+av>=11,<15   # PyAV 15+ elimina metadata_errors y rompe faster-whisper
+sounddevice>=0.4
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
